@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Portfolio website" />
+    <title>Portfolio</title>
+    <!-- All editable content lives in data.js. Only change structure/styling here if needed. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <div class="branding">
+          <h1 id="site-name" class="site-name" aria-label="Name"></h1>
+          <p id="site-tagline" class="tagline"></p>
+        </div>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation"></nav>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle dark mode"
+        >
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero / Intro -->
+      <section
+        id="hero"
+        class="section hero"
+        aria-labelledby="hero-title"
+      ></section>
+
+      <!-- Projects -->
+      <section
+        id="projects"
+        class="section alt"
+        aria-labelledby="projects-title"
+      ></section>
+
+      <!-- About -->
+      <section
+        id="about"
+        class="section"
+        aria-labelledby="about-title"
+      ></section>
+
+      <!-- Skills -->
+      <section
+        id="skills"
+        class="section alt"
+        aria-labelledby="skills-title"
+      ></section>
+
+      <!-- Experience / Timeline (optional) -->
+      <section
+        id="experience"
+        class="section"
+        aria-labelledby="experience-title"
+      ></section>
+
+      <!-- Testimonials (optional) -->
+      <section
+        id="testimonials"
+        class="section alt"
+        aria-labelledby="testimonials-title"
+      ></section>
+
+      <!-- Contact -->
+      <section
+        id="contact"
+        class="section"
+        aria-labelledby="contact-title"
+      ></section>
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+      <div class="container footer-inner">
+        <p id="footer-text"></p>
+        <div
+          id="social-links"
+          class="social-links"
+          aria-label="Social links"
+        ></div>
+      </div>
+    </footer>
+
+    <!-- Data (modify this for your own content) -->
+    <script src="data.js"></script>
+    <!-- Site logic that reads data.js and renders the content -->
+    <script src="script.js"></script>
+    <noscript
+      ><style>
+        .requires-js {
+          display: none;
+        }
+      </style>
+      <div class="no-js-warning">
+        Enable JavaScript to view the portfolio content.
+      </div></noscript
+    >
+  </body>
+</html>
